@@ -1,0 +1,57 @@
+/* h1{
+    color: red;
+}
+
+p{
+    color:rgb(29, 16, 207);
+    background-color: rgba(78, 30, 91, 0.347);
+}
+
+#mypara{
+    background-color: rgb(238, 238, 20);
+}
+
+.red{
+    color: greenyellow;
+    background-color:rgb(29, 16, 207);
+} */
+li,
+div {
+    color: green;
+}
+
+/* .class{
+    color:coral;
+} */
+body {
+    /* background-color : aqua; */
+    /* background-image: url('bg.jpg');
+    background-repeat: no-repeat;
+    background-position: right top; */
+    background-attachment: fixed;
+
+    background: #ffff00;
+
+}
+
+.nav {
+    background: #e7e7da;
+}
+
+.items {
+    background: #de3517;
+}
+
+.item {
+    background: #db07bf;
+}
+
+.class {
+    /* border-style: solid; /*doted hashed */
+    /* border-width: 2px;
+    border-top-style: dashed;
+    border-color: red; */
+    border: 5px solid green;
+    border-radius: 8px;
+    margin-top: 34px
+}

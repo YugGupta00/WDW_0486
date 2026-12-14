@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+h1 {
+    background-color: rgb(200, 193, 193);
+}
+#website{
+    color: red;
+}
+
+#nav1s{
+    background-color: rgba(10, 185, 234, 0.717);
+    color:black;
+    margin:5px;
+    width:150px;
+    height: 100px;
+    padding: 5px;
+    text-decoration: none;
+}
+#nav2s{
+    background-color: rgba(36, 234, 95, 0.973);
+    color:black;
+    margin:5px;
+    width:150px;
+    height: 100px;
+    padding: 5px;
+    text-decoration: none;
+}
