@@ -1,0 +1,37 @@
+.container{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    color: white;
+    background-color: black;
+    padding: 15px;
+}
+.Product{
+    background-color: white;
+    padding: 15px;
+    width: 220px;
+    margin: 20px auto;
+    border: 1px solid lightgray;
+}
+.Product-image{
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+.Product span{
+    color: gray;
+    text-decoration: line-through;
+    margin-left: 5px;
+}
+.order{
+    width: 100%;
+    color: white;
+    background-color: #0875d1;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+}
