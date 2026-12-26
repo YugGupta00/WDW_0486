@@ -10,11 +10,18 @@ h1{
     padding: 15px;
 }
 .Product{
+    font-size: 22px;
+    color: #222;
     background-color: white;
     padding: 15px;
     width: 220px;
     margin: 20px auto;
     border: 1px solid lightgray;
+}
+.description{
+    font-size: 14px;
+    color: gray;
+    line-height: 1.5;
 }
 .Product-image{
     display: block;
@@ -22,16 +29,23 @@ h1{
     height: 200px;
     object-fit: contain;
 }
-.Product span{
+.price span{
     color: gray;
+    font-size: 15px;
     text-decoration: line-through;
     margin-left: 5px;
 }
 .order{
     width: 100%;
+    padding: 10px;
     color: white;
     background-color: #0875d1;
-    border-radius: 3px;
+    border-radius: 5px;
     border: none;
     cursor: pointer;
+}
+.price{
+    font-size: 20px;
+    color: green;
+    font-weight: bold;
 }
