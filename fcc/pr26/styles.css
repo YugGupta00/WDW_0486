@@ -1,0 +1,46 @@
+body{
+  display: block;
+  margin: 8px;
+  background-color: rosybrown;
+  font-family: Arial, sans-serif;
+}
+.designation{
+  color:grey;
+}
+.company{
+  color: darkgrey;
+}
+.business-card{
+  border: 5px solid grey;
+  background-color:white;
+  width: 300px;
+  padding: 20px;
+  margin: 100px;
+  text-align: center;
+  font-size: 16px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.profile-image{
+  max-width: 100%;
+  max-height: 100%;
+}
+p{
+  margin-top:5px;
+  margin-bottom:5px;
+}
+.portfolio-link{
+  display:inline-block;
+  text-decoration: none;
+}
+
+.social-media a{
+  text-decoration: none;
+  color: red;
+  padding: 10px;
+}
+hr{
+  height: 2px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}

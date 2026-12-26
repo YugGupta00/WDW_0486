@@ -1,0 +1,14 @@
+.logo{
+    display: flex;
+}
+.logo-image{
+    width: 10%;
+}
+.photo{
+    margin: auto;
+    width: 75px;
+}
+.value {
+  text-align: right;
+  width: 25%;
+}
